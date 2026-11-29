@@ -7,6 +7,7 @@
 Saint Louis University · Baguio City, Philippines<br>
 4th-Year Computer Science Student | Aspiring Data Engineer<br>
 Dean's Lister (2024–present).<br>
+Aiming for Cum Laude
 Participant in GCI World 2026
 
 ---
