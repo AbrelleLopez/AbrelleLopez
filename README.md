@@ -13,10 +13,14 @@ Participant in GCI World 2026
 
 ## 🌱 Lined Up Responsibilities
 
-- Participating in GCI World 2026
-- Working on a Systematic Literature Review for thesis
-- (To do) Information, Assurance, and Security case study research paper
-- (To do) Work on an improved research paper about NLP
+- Participating in GCI World 2026 (and competition)
+- Working on our Thesis1 proposal 
+- Thesis1 record video presentation 
+- Thesis1 proposal defense
+- Present our IAS mini SLR
+- Present our PPC case studies
+- Imorove our NLP research paper about NLP and publish it
+- Improve our Data mining project and defense
 
 ---
 
