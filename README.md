@@ -7,21 +7,19 @@
 Saint Louis University · Baguio City, Philippines<br>
 4th-Year Computer Science Student | Aspiring Data Engineer<br>
 Dean's Lister (2024–present).<br>
-Aiming for Cum Laude<br>
+Aiming for latin honors<br>
 Participant in GCI World 2026
 
 ---
 
 ## 🌱 Lined Up Responsibilities
 
+- DJ project collaboration
 - Participating in GCI World 2026 (and competition)
-- Working on our Thesis1 proposal 
-- Thesis1 record video presentation 
 - Thesis1 proposal defense
 - Present our IAS mini SLR
 - Present our PPC case studies
-- Imorove our NLP research paper about NLP and publish it
-- Improve our Data mining project and defense
+- Imorove our NLP research paper
 
 ---
 
