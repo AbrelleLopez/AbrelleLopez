@@ -4,22 +4,17 @@
 
 ## 👩‍💻 About Me
 
-Saint Louis University · Baguio City, Philippines<br>
+(SLU) Saint Louis University · Baguio City, Philippines<br>
 4th-Year Computer Science Student | Aspiring Data Engineer<br>
 Dean's Lister (2024–present).<br>
-Aiming for latin honors<br>
-Participant in GCI World 2026
 
 ---
 
 ## 🌱 Lined Up Responsibilities
 
 - DJ project collaboration
-- Participating in GCI World 2026 (and competition)
-- Thesis1 proposal defense
-- Present our IAS mini SLR
-- Present our PPC case studies
-- Imorove our NLP research paper
+- Participating in GCI World 2026
+- Thesis2 preparations
 
 ---
 
